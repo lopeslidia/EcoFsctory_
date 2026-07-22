@@ -1,0 +1,71 @@
+.report-table{
+
+
+background:white;
+
+padding:25px;
+
+border-radius:12px;
+
+box-shadow:0 2px 8px rgba(0,0,0,.1);
+
+
+}
+
+
+
+.report-table h2{
+
+margin-bottom:20px;
+
+}
+
+
+
+.report-table table{
+
+
+width:100%;
+
+border-collapse:collapse;
+
+
+}
+
+
+
+.report-table th{
+
+
+background:#2563eb;
+
+color:white;
+
+padding:15px;
+
+text-align:left;
+
+
+}
+
+
+
+.report-table td{
+
+
+padding:15px;
+
+border-bottom:1px solid #ddd;
+
+
+}
+
+
+
+.report-table tr:hover{
+
+
+background:#f1f5f9;
+
+
+}

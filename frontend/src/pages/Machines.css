@@ -1,0 +1,28 @@
+.machine-page {
+    margin-left: 240px;
+    min-height: 100vh;
+    background: #f4f7fb;
+}
+
+.machine-content {
+    padding: 25px;
+}
+
+.machine-title {
+    font-size: 30px;
+    color: #1e293b;
+    margin-bottom: 25px;
+}
+
+.machine-grid {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .machine-grid {
+        grid-template-columns: 1fr;
+    }
+}

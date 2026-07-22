@@ -1,0 +1,36 @@
+.production-page{
+    margin-left:240px;
+    min-height:100vh;
+    background:#f4f7fb;
+}
+
+.production-content{
+    padding:25px;
+}
+
+.production-title{
+    margin-bottom:25px;
+    color:#1e293b;
+}
+
+.production-grid{
+
+    display:grid;
+
+    grid-template-columns:350px 1fr;
+
+    gap:25px;
+
+    align-items:start;
+
+}
+
+@media(max-width:900px){
+
+    .production-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
