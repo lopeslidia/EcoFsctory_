@@ -1,0 +1,21 @@
+.chart {
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+
+
+.chart h2 {
+
+    margin-bottom:20px;
+
+    color:#1e293b;
+
+}

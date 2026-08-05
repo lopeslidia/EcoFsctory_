@@ -1,0 +1,59 @@
+.machine-table{
+    margin-top:30px;
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.machine-table h2{
+    margin-bottom:20px;
+}
+
+.machine-table table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.machine-table th{
+    background:#2563eb;
+    color:white;
+    padding:15px;
+    text-align:left;
+}
+
+.machine-table td{
+    padding:15px;
+    border-bottom:1px solid #ddd;
+}
+
+.machine-table tr:hover{
+    background:#f8fafc;
+}
+
+.edit{
+    background:#f59e0b;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-right:8px;
+}
+
+.delete{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.edit:hover{
+    background:#d97706;
+}
+
+.delete:hover{
+    background:#dc2626;
+}

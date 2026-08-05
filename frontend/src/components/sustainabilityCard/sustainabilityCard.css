@@ -1,0 +1,62 @@
+.sustainability-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+
+}
+
+
+.card-icon{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    background:#22c55e;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:25px;
+
+}
+
+
+.sustainability-card h3{
+
+    margin:0;
+
+    color:#334155;
+
+}
+
+
+.card-value{
+
+    margin-top:8px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:#16a34a;
+
+}
